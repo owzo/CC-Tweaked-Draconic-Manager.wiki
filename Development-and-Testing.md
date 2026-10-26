@@ -1,3 +1,10 @@
+Contributions and test reports are welcome. See
+[CONTRIBUTING.md](https://github.com/owzo/CC-Tweaked-Draconic-Manager/blob/main/CONTRIBUTING.md) (tests, code style, the in-game test
+report form) and the [code of conduct](https://github.com/owzo/CC-Tweaked-Draconic-Manager/blob/main/CODE_OF_CONDUCT.md). Report security
+problems privately as described in [SECURITY.md](https://github.com/owzo/CC-Tweaked-Draconic-Manager/blob/main/SECURITY.md).
+[ACCESSIBILITY.md](https://github.com/owzo/CC-Tweaked-Draconic-Manager/blob/main/ACCESSIBILITY.md) covers what the UI does for
+readability and its known limits.
+
 ## Trying it on your PC (CraftOS-PC)
 
 [CraftOS-PC](https://www.craftos-pc.cc), by JackMacWindows
