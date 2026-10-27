@@ -5,6 +5,10 @@ and Draconic reactor explosions are permanent.
 
 - Dashboard layout inspired by [drmon](https://github.com/acidjazz/drmon)
   (MIT).
+- The field-feedback trim was prompted by
+  [marten229's fork](https://github.com/marten229/CC-Draconic-Reactor-Manager)
+  of the original version, whose in-game fixes added field-error
+  correction and kept safety checks from firing during start-up.
 - The Extreme/Bigger Reactors approach (rods following an energy-buffer band,
   support for both mods' APIs) was inspired by
   [ReactorController](https://github.com/Kasra-G/ReactorController)
